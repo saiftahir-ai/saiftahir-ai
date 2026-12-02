@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170" role="img" aria-label="Highlights: 3.84 out of 4.0 CGPA, 99.92 percent Matric result, 3 merit awards, 5 roles and programs">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#06B6D4"/></linearGradient></defs>
+<style>.card{animation:fi .8s ease-out backwards}@keyframes fi{from{opacity:0}to{opacity:1}}.bd{animation:dash 6s linear infinite}@keyframes dash{to{stroke-dashoffset:-100}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect width="900" height="170" fill="none"/><g class="card" style="animation-delay:0.0s"><rect x="10" y="10" width="205" height="150" rx="14" fill="#161B22"/>
+<rect class="bd" x="10" y="10" width="205" height="150" rx="14" fill="none" stroke="url(#g)" stroke-width="1.5" pathLength="100" stroke-dasharray="30 70" style="animation-delay:0.0s"/>
+<text x="112.5" y="76" text-anchor="middle" font-size="38" font-weight="700" fill="url(#g)" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">3.84/4.0</text>
+<text x="112.5" y="106" text-anchor="middle" font-size="16" font-weight="600" fill="#F8FAFC" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">BSIT CGPA</text>
+<text x="112.5" y="130" text-anchor="middle" font-size="11.5" fill="#94A3B8" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">Highest in batch</text></g><g class="card" style="animation-delay:0.2s"><rect x="235" y="10" width="205" height="150" rx="14" fill="#161B22"/>
+<rect class="bd" x="235" y="10" width="205" height="150" rx="14" fill="none" stroke="url(#g)" stroke-width="1.5" pathLength="100" stroke-dasharray="30 70" style="animation-delay:0.6s"/>
+<text x="337.5" y="76" text-anchor="middle" font-size="38" font-weight="700" fill="url(#g)" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">99.92%</text>
+<text x="337.5" y="106" text-anchor="middle" font-size="16" font-weight="600" fill="#F8FAFC" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">Matric result</text>
+<text x="337.5" y="130" text-anchor="middle" font-size="11.5" fill="#94A3B8" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">First Division</text></g><g class="card" style="animation-delay:0.4s"><rect x="460" y="10" width="205" height="150" rx="14" fill="#161B22"/>
+<rect class="bd" x="460" y="10" width="205" height="150" rx="14" fill="none" stroke="url(#g)" stroke-width="1.5" pathLength="100" stroke-dasharray="30 70" style="animation-delay:1.2s"/>
+<text x="562.5" y="76" text-anchor="middle" font-size="38" font-weight="700" fill="url(#g)" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">3</text>
+<text x="562.5" y="106" text-anchor="middle" font-size="16" font-weight="600" fill="#F8FAFC" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">Merit awards</text>
+<text x="562.5" y="130" text-anchor="middle" font-size="11.5" fill="#94A3B8" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">PM Laptop · Honhaar · Aspire</text></g><g class="card" style="animation-delay:0.6s"><rect x="685" y="10" width="205" height="150" rx="14" fill="#161B22"/>
+<rect class="bd" x="685" y="10" width="205" height="150" rx="14" fill="none" stroke="url(#g)" stroke-width="1.5" pathLength="100" stroke-dasharray="30 70" style="animation-delay:1.8s"/>
+<text x="787.5" y="76" text-anchor="middle" font-size="38" font-weight="700" fill="url(#g)" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">5</text>
+<text x="787.5" y="106" text-anchor="middle" font-size="16" font-weight="600" fill="#F8FAFC" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">Roles &amp; programs</text>
+<text x="787.5" y="130" text-anchor="middle" font-size="11.5" fill="#94A3B8" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">Since Feb 2025</text></g>
+</svg>

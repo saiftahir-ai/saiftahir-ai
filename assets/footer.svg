@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-label="Closing banner: Learning, building and teaching">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#06B6D4"/></linearGradient><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset=".33" stop-color="#8B5CF6"/><stop offset=".66" stop-color="#06B6D4"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
+<clipPath id="c"><rect width="900" height="120" rx="14"/></clipPath>
+<radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".3"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient></defs>
+<style>.gl{animation:m 10s ease-in-out infinite alternate}@keyframes m{from{transform:translateX(-200px)}to{transform:translateX(200px)}}.bar{animation:b 8s linear infinite}@keyframes b{from{transform:translateX(-450px)}to{transform:translateX(0)}}.tx{animation:fi 1.2s ease-out backwards}@keyframes fi{from{opacity:0}to{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<g clip-path="url(#c)"><rect width="900" height="120" fill="#0D1117"/><ellipse class="gl" cx="450" cy="60" rx="300" ry="90" fill="url(#gl)"/>
+<text class="tx" x="450" y="58" text-anchor="middle" font-size="22" font-weight="600" fill="#F8FAFC" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">Learning, building, and teaching.</text>
+<text class="tx" x="450" y="84" text-anchor="middle" font-size="14" fill="#94A3B8" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">Saif Ur Rahman · Xenoriq Labs</text>
+<svg x="0" y="116" width="900" height="4" viewBox="0 0 900 4"><rect class="bar" width="1800" height="4" fill="url(#sw)"/></svg></g>
+<rect x="1" y="1" width="898" height="118" rx="14" fill="none" stroke="url(#g)" stroke-opacity=".5" stroke-width="1.5"/>
+</svg>
