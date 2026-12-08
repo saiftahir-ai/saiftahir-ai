@@ -92,7 +92,7 @@ I am a Full Stack developer and IT trainer based on three things: building, teac
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saiftahir-ai&layout=compact&hide_border=true&bg_color=0D1117&title_color=3B82F6&text_color=94A3B8" alt="Top languages">
+<img src="assets/top-langs.svg" alt="Top languages" width="420">
 
 <img src="https://streak-stats.demolab.com?user=saiftahir-ai&theme=dark&hide_border=true&background=0D1117&ring=8B5CF6&fire=06B6D4&currStreakLabel=3B82F6" alt="GitHub streak">
 
